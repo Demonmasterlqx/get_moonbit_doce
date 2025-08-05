@@ -1,0 +1,2 @@
+# get_moonbit_docs
+用于爬取moonbit文档并且生成知识库
